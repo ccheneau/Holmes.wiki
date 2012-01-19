@@ -1,1 +1,7 @@
-Welcome to the Holmes wiki!
+## **Changelog**
+
+### Version 0.1.1 (Jan 19 2012)
+- fix HTTP server binding
+
+### Version 0.1 (Jan 17  2012)
+- initial release with UPnp server support
