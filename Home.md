@@ -1,5 +1,10 @@
 ## **Changelog**
 
+### Version 0.2.0 (to come)
+- media index is no more stored in memory
+- update administration site
+- fix IE compatibility
+
 ### Version 0.1.2 (Jan 22 2012)
 - fix podcast management
 - add i18n on admin page: french and english (default) languages supported
