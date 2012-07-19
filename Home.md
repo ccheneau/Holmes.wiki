@@ -4,6 +4,7 @@
 - media index is no more stored in memory
 - update administration site
 - fix IE compatibility
+- fix HTTP server shutdown
 
 ### Version 0.1.2 (Jan 22 2012)
 - fix podcast management
