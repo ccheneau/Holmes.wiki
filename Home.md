@@ -1,7 +1,9 @@
 ## **Changelog**
 
 ### Version 0.2.0 (to come)
+- add linux launch script (tested on Ubuntu and Redhat)
 - media index is no more stored in memory
+- add system tray icon
 - update administration site
 - fix IE compatibility
 - fix HTTP server shutdown
