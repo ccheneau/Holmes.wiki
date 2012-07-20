@@ -4,6 +4,7 @@
 - add linux launch script (tested on Ubuntu and Redhat)
 - media index is no more stored in memory
 - add system tray icon
+- save Holmes configuration to user home directory
 - update administration site
 - fix IE compatibility
 - fix HTTP server shutdown
