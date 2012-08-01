@@ -2,11 +2,11 @@
 
 ### Version 0.2.0 (to come)
 - add linux launch script (tested on Ubuntu and Redhat)
-- media index is no more stored in memory
+- reduce memory consumption
 - add system tray icon
 - save Holmes configuration to user home directory
 - update administration site
-- fix IE compatibility
+- fix IE compatibility on administration page
 - fix HTTP server shutdown
 
 ### Version 0.1.2 (Jan 22 2012)
