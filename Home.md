@@ -1,7 +1,7 @@
 ## **Changelog**
 
 ### Version 0.2.0 (to come)
-- add linux launch script (tested on Ubuntu and Redhat)
+- linux port
 - bug fixes on LG SmartTV devices
 - reduce memory consumption
 - add system tray icon
