@@ -1,13 +1,14 @@
 ## **Changelog**
 
-### Version 0.2.0 (to come)
+### Version 0.2.0 (to come soon)
+- re-licensing to GPLv3
 - linux port
 - bug fixes on LG SmartTV devices
 - reduce memory consumption
 - add system tray icon
 - save Holmes configuration to user home directory
 - update administration site
-- fix IE compatibility on administration page
+- fix IE compatibility on UI page
 - fix HTTP server shutdown
 
 ### Version 0.1.2 (Jan 22 2012)
