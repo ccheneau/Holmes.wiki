@@ -24,8 +24,8 @@ Holmes uses the following frameworks:
 
 Java 6 and [Apache Maven](http://maven.apache.org/) are required to build this project.
 
-## CHANGELOG
-[Change log](ChangeLog)
+## HISTORY
+[Change log](wiki/ChangeLog)
 
 ## INSTALL
 
