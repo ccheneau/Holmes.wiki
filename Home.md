@@ -22,7 +22,8 @@ Holmes uses the following frameworks:
  
 ## REQUIREMENTS
 
-Java 6 and [Apache Maven](http://maven.apache.org/) are required to build this project.
+This application requires java 6 or later.
+[Apache Maven](http://maven.apache.org/) is required to build Holmes.
 
 ## HISTORY
 [Change log](wiki/ChangeLog)
