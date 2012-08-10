@@ -23,6 +23,7 @@ Holmes uses the following frameworks:
 ## REQUIREMENTS
 
 This application requires java 6 or later.
+
 [Apache Maven](http://maven.apache.org/) is required to build Holmes.
 
 ## HISTORY
@@ -30,7 +31,7 @@ This application requires java 6 or later.
 
 ## INSTALL
 
-Download the zip from GitHub or compile sources using Maven (the archive is generated in holmes-package/target directory).
+Download the archive (zip or tag.gz) from GitHub or compile sources using Maven (the archive is generated in holmes-package/target directory).
 
 Run the startup script in bin directory.
 
