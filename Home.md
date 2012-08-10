@@ -10,7 +10,7 @@ This application runs on Windows 7 and Linux.
 Holmes has been tested on following media renderers:
 * [VLC](http://www.videolan.org/vlc/) 2.x
 * Freebox V6 (a french set top box) 
-* LG SmartTV devices
+* LG SmartTV
 
 ## DESCRIPTION
 
