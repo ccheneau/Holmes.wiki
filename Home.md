@@ -26,6 +26,12 @@ Run the startup script in bin directory.
 
 After starting the application, use a web browser to access the user interface at http://ip_of_your_server:8085/ or the system tray icon
 
+## Requirements
+
+This application runs using java 6 or later.
+
+[Apache Maven](http://maven.apache.org/) is required to build Holmes.
+
 ## Dependencies
 
 Holmes uses the following frameworks:
@@ -37,13 +43,6 @@ Holmes uses the following frameworks:
 * [Rome](http://java.net/projects/rome/) for RSS parsing
 * [EHCache](http://ehcache.org/) for caching
 * [JQueryUI](http://jqueryui.com/), [JqGrid](http://www.trirand.com/blog/) and [JsTree](http://www.jstree.com/) for user interface
-
- 
-## Requirements
-
-This application runs using java 6 or later.
-
-[Apache Maven](http://maven.apache.org/) is required to build Holmes.
 
 ## License
 
