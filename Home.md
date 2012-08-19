@@ -14,7 +14,7 @@ Holmes has been tested with following media renderers:
 
 ## History
 
-[Change log](wiki/ChangeLog)
+See [Change log](wiki/ChangeLog)
 
 ## Install
 
