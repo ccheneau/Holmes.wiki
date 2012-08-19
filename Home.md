@@ -12,7 +12,7 @@ Holmes has been tested with following media renderers:
 * Freebox V6 (a french set top box) 
 * LG SmartTV
 
-## DESCRIPTION
+## DEPENDENCIES
 
 Holmes uses the following frameworks:
 
@@ -22,7 +22,7 @@ Holmes uses the following frameworks:
 * [Jersey](http://jersey.java.net/) and [Jackson](http://jackson.codehaus.org/) for back-end REST api
 * [Rome](http://java.net/projects/rome/) for RSS parsing
 * [EHCache](http://ehcache.org/) for caching
-* [JQueryUI](http://jqueryui.com/) for user interface
+* [JQueryUI](http://jqueryui.com/), [JqGrid](http://www.trirand.com/blog/) and [JsTree](http://www.jstree.com/) for user interface
 
  
 ## REQUIREMENTS
