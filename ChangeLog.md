@@ -7,7 +7,7 @@
 - reduce memory consumption
 - add system tray icon
 - save Holmes configuration to user home directory
-- update administration site
+- enhence administration site
 - fix IE compatibility on UI page
 - fix HTTP server shutdown
 
