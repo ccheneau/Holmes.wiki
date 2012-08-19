@@ -12,6 +12,20 @@ Holmes has been tested with following media renderers:
 * Freebox V6 (a french set top box) 
 * LG SmartTV
 
+## History
+
+[Change log](wiki/ChangeLog)
+
+## Install
+
+Download the archive (zip or tag.gz) from GitHub or compile sources using Maven (the archive is generated in holmes-package/target directory).
+
+Run the startup script in bin directory.
+
+## Usage
+
+After starting the application, use a web browser to access the user interface at http://ip_of_your_server:8085/ or the system tray icon
+
 ## Dependencies
 
 Holmes uses the following frameworks:
@@ -30,20 +44,6 @@ Holmes uses the following frameworks:
 This application runs using java 6 or later.
 
 [Apache Maven](http://maven.apache.org/) is required to build Holmes.
-
-## History
-
-[Change log](wiki/ChangeLog)
-
-## Install
-
-Download the archive (zip or tag.gz) from GitHub or compile sources using Maven (the archive is generated in holmes-package/target directory).
-
-Run the startup script in bin directory.
-
-## Usage
-
-After starting the application, use a web browser to access the user interface at http://ip_of_your_server:8085/ or the system tray icon
 
 ## License
 
