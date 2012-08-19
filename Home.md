@@ -12,7 +12,7 @@ Holmes has been tested with following media renderers:
 * Freebox V6 (a french set top box) 
 * LG SmartTV
 
-## DEPENDENCIES
+## Dependencies
 
 Holmes uses the following frameworks:
 
@@ -25,26 +25,27 @@ Holmes uses the following frameworks:
 * [JQueryUI](http://jqueryui.com/), [JqGrid](http://www.trirand.com/blog/) and [JsTree](http://www.jstree.com/) for user interface
 
  
-## REQUIREMENTS
+## Requirements
 
 This application runs using java 6 or later.
 
 [Apache Maven](http://maven.apache.org/) is required to build Holmes.
 
-## HISTORY
+## History
+
 [Change log](wiki/ChangeLog)
 
-## INSTALL
+## Install
 
 Download the archive (zip or tag.gz) from GitHub or compile sources using Maven (the archive is generated in holmes-package/target directory).
 
 Run the startup script in bin directory.
 
-## USAGE
+## Usage
 
 After starting the application, use a web browser to access the user interface at http://ip_of_your_server:8085/ or the system tray icon
 
-## LICENSE
+## License
 
 Copyright (c) 2012 Cedric Cheneau
 
