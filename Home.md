@@ -3,7 +3,7 @@ Holmes
 
 Holmes stands for Home Light Media Server.
 
-A Java application that supports DLNA/UPnP protocol for playing videos, music, pictures and podcasts (RSS) to compatible devices.
+A Java application that implements DLNA/UPnP protocol for playing videos, music, pictures and podcasts (RSS) to compatible devices.
 
 This application runs on Windows 7 and Linux.
 
