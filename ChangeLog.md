@@ -1,6 +1,6 @@
 ## **Changelog**
 
-### Version 0.2.0 (to come soon)
+### Version 0.2.0 (Sep 4 2012)
 - re-licensing to GPLv3
 - linux port
 - bug fixes on LG SmartTV devices
