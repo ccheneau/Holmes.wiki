@@ -18,7 +18,7 @@ See [Change log](wiki/ChangeLog)
 
 ## Install
 
-Download the [archive (zip or tag.gz)] (https://github.com/ccheneau/Holmes/downloads) from GitHub or compile sources using Maven (the archive is generated in holmes-package/target directory).
+Download the [installer or archive] (https://github.com/ccheneau/Holmes/downloads) from GitHub or compile sources using Maven (the archive is generated in holmes-package/target directory).
 
 Run the startup script in bin directory.
 
