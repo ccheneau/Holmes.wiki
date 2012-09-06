@@ -2,8 +2,8 @@
 
 ### Version 0.2.1 (Sep 6 2012)
 - UI enhencements
-- Fix podcast parsing
-- Fix error managment on configuration UI
+- fix podcast parsing
+- fix error managment on configuration UI
 
 ### Version 0.2.0 (Sep 4 2012)
 - re-licensing to GPLv3
