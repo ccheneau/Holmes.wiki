@@ -1,5 +1,10 @@
 ## **Changelog**
 
+### Version 0.2.1 (Sep 6 2012)
+- UI enhencements
+- Fix podcast parsing
+- Fix error managment on configuration UI
+
 ### Version 0.2.0 (Sep 4 2012)
 - re-licensing to GPLv3
 - linux port
@@ -8,7 +13,7 @@
 - add system tray icon
 - save Holmes configuration to user home directory
 - enhence administration site
-- fix IE compatibility on UI page
+- fix IE compatibility on UI
 - fix HTTP server shutdown
 
 ### Version 0.1.2 (Jan 22 2012)
