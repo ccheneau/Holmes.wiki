@@ -3,6 +3,7 @@
 ### Version 0.2.2 (to come soon)
 - fix UI http server port validation
 - add UI parameter to add number to podcast items
+- enhence pocast Rss parsing
 
 ### Version 0.2.1 (Sep 6 2012)
 - UI enhencements
