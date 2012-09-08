@@ -26,6 +26,14 @@ Run the startup script in bin directory.
 
 After starting the application, use a web browser to access the user interface at http://ip_of_your_server:8085/ or the system tray icon
 
+## Podcast
+
+Holmes handles Podcast. IPod compatible podcast should be available on Holmes. 
+
+Here is a list of tested Podcasts:
+
+See [Podcast list](wiki/PocastList)
+
 ## Requirements
 
 This application requires java 6 or later.
