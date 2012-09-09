@@ -34,7 +34,7 @@ This application requires java 6 or later.
 
 ## Podcast
 
-Holmes handles Podcast. IPod compatible podcast should be available on Holmes. 
+IPod compatible podcast should be available on Holmes. 
 
 Here is a list of tested Podcasts:
 
