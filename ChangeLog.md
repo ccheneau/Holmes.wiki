@@ -1,6 +1,6 @@
 ## **Changelog**
 
-### Version 0.2.2 (to come soon)
+### Version 0.2.2 (Sep 9 2012)
 - fix UI http server port validation
 - add UI parameter to add number to podcast items
 - enhence pocast Rss parsing
