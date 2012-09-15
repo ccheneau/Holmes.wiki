@@ -1,5 +1,8 @@
 ## **Changelog**
 
+### Version 0.2.3 (Sep 15 2012)
+- enhence media indexing
+
 ### Version 0.2.2 (Sep 11 2012)
 - fix UI http server port validation
 - add UI parameter to add number to podcast items
