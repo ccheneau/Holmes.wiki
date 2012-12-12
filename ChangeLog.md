@@ -1,12 +1,16 @@
 ## **Changelog**
 
+### Version 0.3.0 (Dec 12 2012)
+- add m3u playlist management
+- fix java home location in windows launcher
+
 ### Version 0.2.3 (Sep 15 2012)
 - enhence media indexing
 
 ### Version 0.2.2 (Sep 11 2012)
 - fix UI http server port validation
 - add UI parameter to add number to podcast items
-- enhence pocast Rss parsing
+- enhence podcast Rss parsing
 
 ### Version 0.2.1 (Sep 6 2012)
 - UI enhencements
