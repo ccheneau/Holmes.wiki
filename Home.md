@@ -51,7 +51,7 @@ Holmes uses the following frameworks:
 * [Guice](http://code.google.com/p/google-guice/) for dependency injection
 * [Jersey](http://jersey.java.net/) and [Jackson](http://jackson.codehaus.org/) for back-end REST api
 * [Rome](http://java.net/projects/rome/) for RSS parsing
-* [EHCache](http://ehcache.org/) for caching
+* [Guava](http://code.google.com/p/guava-libraries/) for caching and coding facilities
 * [JQueryUI](http://jqueryui.com/), [JqGrid](http://www.trirand.com/blog/) and [JsTree](http://www.jstree.com/) for user interface
 
 ## License
