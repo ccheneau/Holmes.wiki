@@ -18,7 +18,9 @@ Current version is 0.3.0. See [Change log](wiki/ChangeLog)
 
 ## Install
 
-Download the [installer or archive] (https://github.com/ccheneau/Holmes/downloads) from GitHub or compile sources using Maven (the archive is generated in holmes-package/target directory).
+Download the installer or archive or compile sources using Maven (the archive is generated in holmes-package/target directory).
+* [Holmes 0.3.0 tar.gz](http://dl.dropbox.com/u/45251579/Holmes/holmes-0.3.0.tar.gz)
+* [Holmes 0.3.0 Windows installer](http://dl.dropbox.com/u/45251579/Holmes/holmes-0.3.0-setup.exe)
 
 Run the startup script in bin directory.
 
