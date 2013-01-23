@@ -1,5 +1,8 @@
 ## **Changelog**
 
+### Version 0.3.1 (Jan 23 2013)
+- code optimization and minor bug fixes
+
 ### Version 0.3.0 (Dec 12 2012)
 - add m3u playlist management
 - fix java home location in windows launcher
