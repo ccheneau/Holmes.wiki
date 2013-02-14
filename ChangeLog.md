@@ -1,5 +1,8 @@
 ## **Changelog**
 
+### Version 0.3.2 (Feb 14 2013)
+- add support for external subtitles files (srt, sub)
+
 ### Version 0.3.1 (Jan 23 2013)
 - code optimization and minor bug fixes
 
