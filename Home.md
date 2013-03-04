@@ -47,12 +47,13 @@ See [Podcast list](wiki/PocastList)
 Holmes uses the following frameworks:
 
 * [Cling](http://teleal.org/projects/cling/) as UPnP server
-* [Netty](http://www.jboss.org/netty/) as HTTP server (streaming and HTML pages)
+* [Netty](http://netty.io/) as HTTP server (streaming and HTML pages)
 * [Guice](http://code.google.com/p/google-guice/) for dependency injection
 * [Jersey](http://jersey.java.net/) and [Jackson](http://jackson.codehaus.org/) for back-end REST api
 * [Rome](http://java.net/projects/rome/) for RSS parsing
-* [Guava](http://code.google.com/p/guava-libraries/) for caching and coding facilities
+* [Guava](http://code.google.com/p/guava-libraries/) for caching, event bus and coding facilities
 * [JQueryUI](http://jqueryui.com/), [JqGrid](http://www.trirand.com/blog/) and [JsTree](http://www.jstree.com/) for user interface
+* [Twitter Bootstrap](http://twitter.github.com/bootstrap/), [Backbone.js](http://backbonejs.org/), [JQueryUI](http://jqueryui.com/) and [JsTree](http://www.jstree.com/) for user interface (in next Holmes release)
 
 ## License
 
