@@ -38,9 +38,9 @@ This application requires java 6 or later.
 
 IPod compatible podcast should be available on Holmes. 
 
-Here is a list of tested Podcasts:
+Here is a list of tested Podcasts: [Podcast list](wiki/PocastList)
 
-See [Podcast list](wiki/PocastList)
+Feel free to complete this list.
 
 ## Dependencies
 
