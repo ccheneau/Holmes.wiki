@@ -47,7 +47,7 @@ Feel free to complete this list.
 Holmes uses the following frameworks:
 
 * [Cling](http://teleal.org/projects/cling/) as UPnP server
-* [Netty](http://netty.io/) as HTTP server (streaming and HTML pages)
+* [Netty](http://netty.io/) as HTTP server (streaming, HTML pages and REST api hosting)
 * [Guice](http://code.google.com/p/google-guice/) for dependency injection
 * [Jersey](http://jersey.java.net/) and [Jackson](http://jackson.codehaus.org/) for back-end REST api
 * [Rome](http://java.net/projects/rome/) for RSS parsing
