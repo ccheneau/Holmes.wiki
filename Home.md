@@ -19,8 +19,8 @@ Current version is 0.4.0 See [Change log](wiki/ChangeLog)
 ## Install
 
 Download the installer or archive or compile sources using Maven (the archive is generated in holmes-package/target directory).
-* [Holmes 0.3.2 tar.gz](http://holmes-upnp.googlecode.com/files/holmes-0.3.2.tar.gz)
-* [Holmes 0.3.2 Windows installer](http://holmes-upnp.googlecode.com/files/holmes-0.3.2-setup.exe)
+* [Holmes 0.4.0 tar.gz](http://holmes-upnp.googlecode.com/files/holmes-0.4.0.tar.gz)
+* [Holmes 0.4.0 Windows installer](http://holmes-upnp.googlecode.com/files/holmes-0.4.0-setup.exe)
 
 Run the startup script in bin directory.
 
@@ -52,8 +52,7 @@ Holmes uses the following frameworks:
 * [Jersey](http://jersey.java.net/) and [Jackson](http://jackson.codehaus.org/) for back-end REST api
 * [Rome](http://java.net/projects/rome/) for RSS parsing
 * [Guava](http://code.google.com/p/guava-libraries/) for caching, event bus and coding facilities
-* [JQueryUI](http://jqueryui.com/), [JqGrid](http://www.trirand.com/blog/) and [JsTree](http://www.jstree.com/) for user interface
-* [Twitter Bootstrap](http://twitter.github.com/bootstrap/), [Backbone.js](http://backbonejs.org/), [JQueryUI](http://jqueryui.com/) and [JsTree](http://www.jstree.com/) for user interface (in next Holmes release)
+* [Twitter Bootstrap](http://twitter.github.com/bootstrap/), [Backbone.js](http://backbonejs.org/), [JQueryUI](http://jqueryui.com/) and [JsTree](http://www.jstree.com/) for user interface
 
 ## License
 
