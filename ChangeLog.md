@@ -2,7 +2,7 @@
 
 ### Version 0.4.0 (to come)
 - new UI based on twitter bootstrap and backbone.js
-- upgrade dependencies (Netty 4.0.0, Cling 2.0, Guava 14.0 ...)
+- upgrade dependencies (Netty 4.0.0 CR2, Cling 2.0, Guava 14.0 ...)
 - enhence media index management
 
 ### Version 0.3.2 (Feb 14 2013)
