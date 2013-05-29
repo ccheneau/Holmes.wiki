@@ -4,6 +4,7 @@
 - new UI based on twitter bootstrap and backbone.js
 - upgrade dependencies (Netty 4.0.0 CR2, Cling 2.0, Guava 14.0 ...)
 - enhence media index management
+- switch to java 7
 
 ### Version 0.3.2 (Feb 14 2013)
 - add support for external subtitles files (srt, sub)
