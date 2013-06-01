@@ -2,6 +2,7 @@
 
 ### Version 0.4.1 (to come...)
 - fix UI on low resolution screens
+- fix UI on IE9
 
 ### Version 0.4.0 (May 11 2013)
 - new UI based on twitter bootstrap and backbone.js
