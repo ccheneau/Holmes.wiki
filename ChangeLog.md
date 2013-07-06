@@ -1,7 +1,7 @@
 ## **Changelog**
 
 ### Version 0.4.1 (to come...)
-- fix UI on low resolution screens
+- make UI more responsive
 - fix UI on IE9
 
 ### Version 0.4.0 (May 11 2013)
