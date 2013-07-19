@@ -32,7 +32,7 @@ After starting the application, use a web browser to access the user interface a
 
 This application requires java 7 or later.
 
-Use [Apache Maven](http://maven.apache.org/) to build Holmes.
+Use [Maven](http://maven.apache.org/) to build Holmes.
 
 ## Podcast
 
