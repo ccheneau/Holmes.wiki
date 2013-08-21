@@ -14,7 +14,7 @@ Holmes has been tested with following media renderers:
 
 ## History
 
-Current version is 0.4.1 See [Relases](releases)
+Current version is 0.4.2 See [Relases](releases)
 
 ## Install
 
