@@ -14,13 +14,13 @@ Holmes has been tested with following media renderers:
 
 ## History
 
-Current version is 0.4.2 See [Relases](releases)
+Current version is 0.4.4 See [Relases](releases)
 
 ## Install
 
-Download the installer or archive or compile sources using Maven (the archive is generated in holmes-package/target directory).
-* [Holmes 0.4.1 tar.gz](http://holmes-upnp.googlecode.com/files/holmes-0.4.1.tar.gz)
-* [Holmes 0.4.1 Windows installer](http://holmes-upnp.googlecode.com/files/holmes-0.4.1-setup.exe)
+Download Windows installer, Linux archive or compile sources using Maven (the archive is generated in holmes-package/target directory).
+* [Holmes 0.4.4 tar.gz](http://holmes-upnp.googlecode.com/files/holmes-0.4.4.tar.gz)
+* [Holmes 0.4.4 Windows installer](http://holmes-upnp.googlecode.com/files/holmes-0.4.4-setup.exe)
 
 Run the startup script in bin directory.
 
