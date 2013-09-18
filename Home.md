@@ -28,7 +28,7 @@ After starting the application, use a web browser to access the user interface a
 
 ## Requirements
 
-This application requires java 7 or later.
+This application runs on java 7 or later.
 
 Use [Maven](http://maven.apache.org/) to build Holmes.
 
