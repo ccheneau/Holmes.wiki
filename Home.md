@@ -18,9 +18,7 @@ Current version is 0.4.4 See [Relases](releases)
 
 ## Install
 
-Download Windows installer, Linux archive or compile sources using Maven (the archive is generated in holmes-package/target directory).
-* [Holmes 0.4.4 tar.gz](http://holmes-upnp.googlecode.com/files/holmes-0.4.4.tar.gz)
-* [Holmes 0.4.4 Windows installer](http://holmes-upnp.googlecode.com/files/holmes-0.4.4-setup.exe)
+Download latest [Relase](releases) or compile sources using Maven (the archive is generated in holmes-package/target directory).
 
 Run the startup script in bin directory.
 
