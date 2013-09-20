@@ -8,6 +8,7 @@ French audio podcast on java technologies
 
 ### Allociné
 French video podcast on cinema
+- http://rss.allocine.fr/bandesannonces/ipod
 - http://rss.allocine.fr/fauxraccord/ipod
 
 ### Europe 1
