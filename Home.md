@@ -42,7 +42,7 @@ Feel free to complete this list.
 
 ## Dependencies
 
-Holmes uses the following frameworks:
+Holmes uses following frameworks:
 
 * [Cling](http://teleal.org/projects/cling/) as UPnP server
 * [Netty](http://netty.io/) as HTTP server (streaming, HTML pages and REST api hosting)
