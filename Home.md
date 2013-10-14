@@ -18,7 +18,7 @@ Current version is 0.5.0 See [Releases](releases)
 
 ## Install
 
-Download latest [Relase](releases) or compile sources using Maven (the archive is generated in holmes-package/target directory).
+Download latest [Release](releases) or compile sources using Maven (the archive is generated in holmes-package/target directory).
 
 Run the startup script in bin directory.
 
