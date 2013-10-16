@@ -50,7 +50,7 @@ Holmes uses following frameworks:
 * [RESTEasy](http://www.jboss.org/resteasy/ ) and [Jackson](http://jackson.codehaus.org/) for back-end REST api
 * [Rome](http://java.net/projects/rome/) for RSS parsing
 * [Guava](http://code.google.com/p/guava-libraries/) for caching, event bus and coding facilities
-* [Twitter Bootstrap](http://twitter.github.com/bootstrap/), [Backbone.js](http://backbonejs.org/), [JQueryUI](http://jqueryui.com/) and [JsTree](http://www.jstree.com/) for user interface
+* [Bootstrap](http://getbootstrap.com/), [Backbone.js](http://backbonejs.org/), [JQueryUI](http://jqueryui.com/) and [JsTree](http://www.jstree.com/) for user interface
 
 ## License
 
