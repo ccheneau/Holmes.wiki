@@ -7,10 +7,11 @@ A Java application that implements DLNA/UPnP protocol for playing videos, music,
 
 This application runs on Windows 7 and Linux.
 
-Holmes has been tested with following media renderers:
+Holmes has been tested with devices:
 * [VLC](http://www.videolan.org/vlc/) 2.x
 * Freebox V6 (a french set top box) 
 * LG SmartTV
+* PlayStation 3
 
 ## History
 
