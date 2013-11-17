@@ -3,19 +3,19 @@ Holmes
 
 Holmes stands for Home Light Media Server.
 
-A Java application that implements DLNA/UPnP protocol for playing videos, music, pictures and podcasts (RSS) to compatible devices.
+A Java application that implements DLNA/UPnP protocol for playing videos, music, pictures, podcasts (RSS) and [Icecast](http://www.icecast.org/) web radio to compatible devices.
 
 This application runs on Windows 7 and Linux.
 
 Holmes has been tested with devices:
 * [VLC](http://www.videolan.org/vlc/) 2.x
+* PlayStation 3
 * Freebox V6 (a french set top box) 
 * LG SmartTV
-* PlayStation 3
 
 ## History
 
-Current version is 0.5.0 See [Releases](releases)
+Current version is 0.6.0 See [Releases](releases)
 
 ## Install
 
