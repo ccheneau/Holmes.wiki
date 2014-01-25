@@ -15,11 +15,11 @@ Holmes has been tested with devices:
 
 ## History
 
-Current version is 0.6.2 See [Releases](releases)
+Current version is 0.6.2 See [Releases](https://github.com/ccheneau/Holmes/releases)
 
 ## Install
 
-Download latest [Release](releases) or compile sources using Maven (the archive is generated in holmes-package/target directory).
+Download latest [Release](https://github.com/ccheneau/Holmes/releases) or compile sources using Maven (the archive is generated in holmes-package/target directory).
 
 Run the startup script in bin directory.
 
