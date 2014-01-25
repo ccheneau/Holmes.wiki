@@ -15,7 +15,7 @@ Holmes has been tested with devices:
 
 ## History
 
-Current version is 0.6.1 See [Releases](releases)
+Current version is 0.6.2 See [Releases](releases)
 
 ## Install
 
