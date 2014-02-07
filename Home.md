@@ -55,7 +55,7 @@ Holmes uses following frameworks:
 
 ## License
 
-Copyright (c) 2012-2013 Cedric Cheneau
+Copyright (c) 2012-2014 Cedric Cheneau
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
