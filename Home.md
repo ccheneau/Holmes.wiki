@@ -15,7 +15,7 @@ Holmes has been tested with devices:
 
 ## History
 
-Current version is 0.6.3 See [Releases](https://github.com/ccheneau/Holmes/releases)
+Current version is 0.6.4 See [Releases](https://github.com/ccheneau/Holmes/releases)
 
 ## Install
 
